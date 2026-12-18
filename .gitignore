@@ -63,3 +63,29 @@ Thumbs.db
 '@ | Set-Content -Path .gitignore -Encoding UTF8
 /.gitignore1
 /gitignore1
+
+# Backend local resources
+/backend/.env
+/backend/.venv/
+/backend/venv/
+/backend/data/
+/backend/uploads/
+/backend/qdrant_storage/
+/backend/local_qdrant/
+/backend/logs/
+
+# Credentials
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Local database
+*.sqlite
+*.sqlite3
+*.db
+
+# Model weights
+*.safetensors
+*.pth
+*.onnx
