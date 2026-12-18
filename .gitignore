@@ -1,0 +1,65 @@
+@'
+# Environment Variables
+.env
+.env.*
+!.env.example
+*副本*.txt
+/*.txt
+!requirements.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Local Data
+/data/
+/models/
+uploads/
+qdrant_storage/
+qdrant_data/
+local_qdrant/
+
+# Model Weights
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.rdb
+
+# Logs
+logs/
+*.log
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+/--local-dir
+/gitignore
+'@ | Set-Content -Path .gitignore -Encoding UTF8
+/.gitignore1
+/gitignore1
